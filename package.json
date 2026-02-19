@@ -3,9 +3,9 @@
     "dotenv": "^16.4.5"
   },
   "devDependencies": {
-    "webpack": "^5.64.4",
+    "webpack": "^5.105.2",
     "webpack-cli": "^4.9.1",
-    "babel-loader": "^8.2.3",
+    "babel-loader": "^10.0.0",
     "@babel/core": "^7.15.5",
     "@babel/preset-env": "^7.15.6",
     "dotenv-webpack": "^7.0.2"
